@@ -1,16 +1,13 @@
-## Hi there 👋
+# Swat Hasan Prince
 
-<!--
-**swathasanprince/swathasanprince** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Business Strategy | Digital Transformation | Process Optimization**
 
-Here are some ideas to get you started:
+I work at the intersection of business strategy, technology and financial services, with an interest in turning ideas into practical systems and improving how organisations work.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My professional interests include business strategy, digital transformation, process optimisation, automation and operational excellence.
+
+Beyond work, I am curious about history, science, technology, human nature and the unanswered questions of existence. I enjoy exploring how things work, why people think as they do, and how knowledge can shape what comes next.
+
+**Personal website:** https://swathasanprince.github.io/
+
+**LinkedIn:** https://www.linkedin.com/in/swat-hasan-prince/
